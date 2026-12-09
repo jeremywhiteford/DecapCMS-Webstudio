@@ -27,21 +27,15 @@ public/images/
 /public/categories/*.json
 /public/tags/*.json
 
-# But include these specific images
-!/images/uploads/webstudio.svg
-!/images/uploads/decap-cms.svg
-
-# Content files - only track sample files
+# Content files - only track the README and the .gitkeep files
 /content/**
-!/content/authors/sample-author.md
-!/content/blog/sample-post.md
-!/content/categories/sample-category.md
-!/content/tags/sample-tag.md
+!/content/*/
+!/content/README.md
+!/content/*/.gitkeep
 
 # Image uploads
 /images/uploads/**
-!/images/uploads/webstudio.svg
-!/images/uploads/decap-cms.svg
+!/images/uploads/README.md
 
 # Log files
 npm-debug.log*
